@@ -74,5 +74,9 @@
     "entrega": "o kit com as 10 peças do funcionário de IA, com os arquivos prontos pra copiar",
     "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/funcionario",
     "youtube": "W66q98L62Yc"
+  },
+  "CASA": {
+    "entrega": "o passo a passo da planta à casa 3D, com os pedidos prontos",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/casa"
   }
 }
