@@ -1,0 +1,25 @@
+<title>Passeio 360</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Figtree:wght@500;600&display=swap">
+<style>
+/* Layout: 360 em tela cheia; nome do cômodo embaixo à esquerda; portas são os botões */
+:root{--cal:#fbf7ee;--noite:#10120f;--ouro:#e6b25c;--serifa:"Cormorant Garamond",Georgia,serif;--texto:Figtree,system-ui,sans-serif;color-scheme:dark;padding:0!important}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--noite);color:var(--cal);font-family:var(--texto);touch-action:none;user-select:none;-webkit-user-select:none;overscroll-behavior:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;cursor:grab}canvas:active{cursor:grabbing}
+.veu{position:fixed;inset:0;pointer-events:none;background:linear-gradient(to top,#000a,#0000 34%),radial-gradient(120% 90% at 50% 50%,#0000 60%,#0006)}
+#nome{position:fixed;left:max(22px,env(safe-area-inset-left,0px));bottom:calc(92px + env(safe-area-inset-bottom,0px));pointer-events:none;text-shadow:0 2px 24px #000b;transition:opacity .7s,transform .7s}
+#nome h2{font:400 clamp(40px,9vw,74px)/1 var(--serifa);margin:0 0 6px}#nome p{margin:0;font-size:15px;max-width:24em;line-height:1.4}
+.sai{opacity:0;transform:translateY(10px)}
+.barra{position:fixed;left:max(18px,env(safe-area-inset-left,0px));right:max(18px,env(safe-area-inset-right,0px));bottom:calc(22px + env(safe-area-inset-bottom,0px));display:flex;gap:10px;flex-wrap:wrap}
+button{font:600 14px var(--texto);color:var(--cal);border:1px solid #fff6;background:#10120f80;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:4px;padding:13px 18px;cursor:pointer}
+button:focus-visible{outline:2px solid var(--ouro);outline-offset:2px}
+.porta{position:fixed;left:0;top:0;padding:0;border:0;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;display:grid;justify-items:center;gap:8px;text-shadow:0 1px 10px #000;will-change:transform}
+.porta i{width:58px;height:58px;border-radius:50%;border:2px solid var(--cal);background:#e6b25c55;box-shadow:0 0 0 0 #fbf7ee88;animation:p 2.2s infinite}
+.porta span{background:#10120fb3;padding:6px 12px;border-radius:4px;white-space:nowrap}
+@keyframes p{to{box-shadow:0 0 0 22px #fbf7ee00}}@media (prefers-reduced-motion:reduce){.porta i{animation:none}}
+#dica{position:fixed;left:0;right:0;top:calc(20px + env(safe-area-inset-top,0px));text-align:center;font-size:15px;pointer-events:none;text-shadow:0 1px 12px #000;transition:opacity .8s;padding:0 20px}
+#carga{position:fixed;inset:0;display:grid;place-items:center;background:var(--noite);font:400 34px var(--serifa);transition:opacity .9s}
+</style>
+<div class="veu"></div><div id="nome"><h2></h2><p></p></div><div id="dica">Arrasta para olhar em volta. Rola ou toca no círculo para entrar.</div>
+<div id="portas"></div><div class="barra"><button id="voltar" hidden>Voltar</button><button id="hora" hidden>Anoitecer</button><button id="som">Ligar som</button></div><div id="carga">Abrindo a casa…</div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
+<script type="module">

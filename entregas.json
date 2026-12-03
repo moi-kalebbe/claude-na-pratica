@@ -94,5 +94,10 @@
   "entrega": "o passo a passo da luta com Blender, Mixamo e Google Flow, com os pedidos prontos",
   "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/luta",
   "youtube": "iQTDVQUxzpU"
+ },
+ "MUNDO": {
+  "entrega": "o passo a passo do site em que dá para entrar, com os pedidos prontos e o código",
+  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/mundo",
+  "youtube": "R16A8DWkQKI"
  }
 }
