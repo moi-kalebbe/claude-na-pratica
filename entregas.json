@@ -89,5 +89,10 @@
   "entrega": "o passo a passo da câmera que atravessa o carro, com os pedidos prontos",
   "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/carro",
   "youtube": "--jtMvAS3jo"
+ },
+ "LUTA": {
+  "entrega": "o passo a passo da luta com Blender, Mixamo e Google Flow, com os pedidos prontos",
+  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/luta",
+  "youtube": "iQTDVQUxzpU"
  }
 }
