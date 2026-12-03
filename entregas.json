@@ -84,5 +84,10 @@
   "entrega": "o passo a passo da abelha no Blender + Google Flow, com os pedidos prontos",
   "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/abelha",
   "youtube": "IYi1_nDJ0r8"
+ },
+ "CARRO": {
+  "entrega": "o passo a passo da câmera que atravessa o carro, com os pedidos prontos",
+  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/carro",
+  "youtube": "--jtMvAS3jo"
  }
 }
