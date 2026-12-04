@@ -1,103 +1,108 @@
 {
- "FILME": {
-  "entrega": "os 3 pedidos de propaganda e o passo a passo pra fazer o teu",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/filme",
-  "youtube": "dqOywYbBVZk"
- },
- "ESTILO": {
-  "entrega": "o passo a passo dos 10 estilos, com os pedidos prontos",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/estilo"
- },
- "PROMPT": {
-  "entrega": "o botão Prompt Master pronto e o passo a passo",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/prompt"
- },
- "MARKETING": {
-  "entrega": "o time de marketing grátis pro Claude e o passo a passo completo",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/marketing",
-  "youtube": "As8psdnykiA"
- },
- "MOD": {
-  "entrega": "os 3 prompts dos mods e mais 10 ideias de mods do Claude",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/mod",
-  "youtube": "xdxMrr9_CZc"
- },
- "PEIXINHO": {
-  "entrega": "o link do método do elefante e do peixinho e como usar",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/peixinho",
-  "youtube": "qOwiFiRKlZI"
- },
- "FABLE": {
-  "entrega": "a skill que monta a cena 3D com um pedido só, e como instalar",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/fable"
- },
- "SOM": {
-  "entrega": "o pedido que instala os 3 plugins de som e o guia de como usar",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/som",
-  "youtube": "a-EAWuONikc"
- },
- "COPIA": {
-  "entrega": "o link do repositório que copia qualquer vídeo e o passo a passo pra instalar no Claude",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/copia",
-  "youtube": "PmooJks63DI"
- },
- "TEXTO": {
-  "entrega": "o link do Humanizer e como instala no Claude",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/texto",
-  "youtube": "dKxFaYfs3NQ"
- },
- "INSTAGRAM": {
-  "entrega": "o link das 13 skills de Instagram e como instala no Claude",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/instagram",
-  "youtube": "Uuas5fLGpqk"
- },
- "ANIMA": {
-  "entrega": "os 4 comandos das animações e como instala a Lemo-Opuscar",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/anima",
-  "youtube": "bM-m6P3re-o"
- },
- "VIDA": {
-  "entrega": "os 4 pedidos dos funcionários de IA prontos pra colar",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/vida",
-  "youtube": "7hqSbkmYiTI"
- },
- "GTA": {
-  "entrega": "o prompt pra tu virar personagem do GTA 6",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/gta"
- },
- "SKILL": {
-  "entrega": "a skill que audita teu site como o Google e a IA, e o passo a passo pra instalar",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/skill",
-  "youtube": "9AQEjq-GCLA"
- },
- "FUNCIONARIO": {
-  "entrega": "o kit com as 10 peças do funcionário de IA, com os arquivos prontos pra copiar",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/funcionario",
-  "youtube": "W66q98L62Yc"
- },
- "CASA": {
-  "entrega": "o passo a passo da planta à casa 3D, com os pedidos prontos",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/casa",
-  "youtube": "cxdcFOJbJQA"
- },
- "ABELHA": {
-  "entrega": "o passo a passo da abelha no Blender + Google Flow, com os pedidos prontos",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/abelha",
-  "youtube": "IYi1_nDJ0r8"
- },
- "CARRO": {
-  "entrega": "o passo a passo da câmera que atravessa o carro, com os pedidos prontos",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/carro",
-  "youtube": "--jtMvAS3jo"
- },
- "LUTA": {
-  "entrega": "o passo a passo da luta com Blender, Mixamo e Google Flow, com os pedidos prontos",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/luta",
-  "youtube": "iQTDVQUxzpU"
- },
- "MUNDO": {
-  "entrega": "o passo a passo do site em que dá para entrar, com os pedidos prontos e o código",
-  "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/mundo",
-  "youtube": "R16A8DWkQKI"
- }
+  "FILME": {
+    "entrega": "os 3 pedidos de propaganda e o passo a passo pra fazer o teu",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/filme",
+    "youtube": "dqOywYbBVZk"
+  },
+  "ESTILO": {
+    "entrega": "o passo a passo dos 10 estilos, com os pedidos prontos",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/estilo"
+  },
+  "PROMPT": {
+    "entrega": "o botão Prompt Master pronto e o passo a passo",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/prompt"
+  },
+  "MARKETING": {
+    "entrega": "o time de marketing grátis pro Claude e o passo a passo completo",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/marketing",
+    "youtube": "As8psdnykiA"
+  },
+  "MOD": {
+    "entrega": "os 3 prompts dos mods e mais 10 ideias de mods do Claude",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/mod",
+    "youtube": "xdxMrr9_CZc"
+  },
+  "PEIXINHO": {
+    "entrega": "o link do método do elefante e do peixinho e como usar",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/peixinho",
+    "youtube": "qOwiFiRKlZI"
+  },
+  "FABLE": {
+    "entrega": "a skill que monta a cena 3D com um pedido só, e como instalar",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/fable"
+  },
+  "SOM": {
+    "entrega": "o pedido que instala os 3 plugins de som e o guia de como usar",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/som",
+    "youtube": "a-EAWuONikc"
+  },
+  "COPIA": {
+    "entrega": "o link do repositório que copia qualquer vídeo e o passo a passo pra instalar no Claude",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/copia",
+    "youtube": "PmooJks63DI"
+  },
+  "TEXTO": {
+    "entrega": "o link do Humanizer e como instala no Claude",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/texto",
+    "youtube": "dKxFaYfs3NQ"
+  },
+  "INSTAGRAM": {
+    "entrega": "o link das 13 skills de Instagram e como instala no Claude",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/instagram",
+    "youtube": "Uuas5fLGpqk"
+  },
+  "ANIMA": {
+    "entrega": "os 4 comandos das animações e como instala a Lemo-Opuscar",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/anima",
+    "youtube": "bM-m6P3re-o"
+  },
+  "VIDA": {
+    "entrega": "os 4 pedidos dos funcionários de IA prontos pra colar",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/vida",
+    "youtube": "7hqSbkmYiTI"
+  },
+  "GTA": {
+    "entrega": "o prompt pra tu virar personagem do GTA 6",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/gta"
+  },
+  "SKILL": {
+    "entrega": "a skill que audita teu site como o Google e a IA, e o passo a passo pra instalar",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/skill",
+    "youtube": "9AQEjq-GCLA"
+  },
+  "FUNCIONARIO": {
+    "entrega": "o kit com as 10 peças do funcionário de IA, com os arquivos prontos pra copiar",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/funcionario",
+    "youtube": "W66q98L62Yc"
+  },
+  "CASA": {
+    "entrega": "o passo a passo da planta à casa 3D, com os pedidos prontos",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/casa",
+    "youtube": "cxdcFOJbJQA"
+  },
+  "ABELHA": {
+    "entrega": "o passo a passo da abelha no Blender + Google Flow, com os pedidos prontos",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/abelha",
+    "youtube": "IYi1_nDJ0r8"
+  },
+  "CARRO": {
+    "entrega": "o passo a passo da câmera que atravessa o carro, com os pedidos prontos",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/carro",
+    "youtube": "--jtMvAS3jo"
+  },
+  "LUTA": {
+    "entrega": "o passo a passo da luta com Blender, Mixamo e Google Flow, com os pedidos prontos",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/luta",
+    "youtube": "iQTDVQUxzpU"
+  },
+  "MUNDO": {
+    "entrega": "o passo a passo do site em que dá para entrar, com os pedidos prontos e o código",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/mundo",
+    "youtube": "R16A8DWkQKI"
+  },
+  "MD": {
+    "entrega": "o checklist do que tirar e do que deixar no teu CLAUDE.md, com o pedido pronto",
+    "link": "https://github.com/moi-kalebbe/claude-na-pratica/tree/main/md",
+    "youtube": "1q6kU5U8Owo"
+  }
 }
