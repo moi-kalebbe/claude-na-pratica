@@ -16,5 +16,6 @@ Os materiais que eu mando para quem comenta nos meus vídeos do Instagram ([@moi
 | [FUNCIONARIO](funcionario) | o kit das 10 peças do funcionário de IA (CLAUDE.md, skill, hook, tarefa agendada...), com os arquivos prontos |
 | [LUTA](luta) | os scripts do Blender e os pedidos para entrares numa cena de ação com o teu rosto |
 | [MUNDO](mundo) | o site em que dá para entrar: fotos que viram 360 e passeio no navegador, com o código |
+| [GENESIS](genesis) | o desenho animado de história no estilo mangá, com o pedido pronto pro Claude Code |
 
 Tudo aqui é grátis. Toda semana eu testo uma IA nova e a entrega dela entra aqui.
