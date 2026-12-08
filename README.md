@@ -2,6 +2,8 @@
 
 Os materiais que eu mando para quem comenta nos meus vídeos do Instagram ([@moiseskalebbe](https://www.instagram.com/moiseskalebbe/)). Cada pasta é a entrega de uma palavra:
 
+> Agora tudo isso também está no meu site, mais fácil de ler no celular: **[moiseskalebbe.com/testei](https://moiseskalebbe.com/testei)**.
+
 | Palavra | O que tem |
 |---|---|
 | [FILME](filme) | a skill que faz filme só com código e os 3 pedidos de propaganda |
