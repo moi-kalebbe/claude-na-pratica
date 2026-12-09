@@ -141,5 +141,10 @@
     "entrega": "os 3 prompts testados pra o Claude achar vagas, adaptar teu currículo e montar a planilha de candidaturas",
     "link": "https://moiseskalebbe.com/testei/vaga",
     "youtube": "x4nIRytb-lk"
+  },
+  "MCP": {
+    "entrega": "os 5 MCPs com o comando pra instalar cada um no Claude Code e como pedir",
+    "link": "https://moiseskalebbe.com/testei/mcp",
+    "youtube": "fWzSejqbcac"
   }
 }
