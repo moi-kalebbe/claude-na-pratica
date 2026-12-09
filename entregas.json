@@ -136,5 +136,9 @@
     "entrega": "o passo a passo dos 3 sistemas que fazem o Claude Code aprender com vídeos do YouTube, com o roteiro pronto pra colar",
     "link": "https://moiseskalebbe.com/testei/youtube",
     "youtube": "g9MrRUA4ks8"
+  },
+  "VAGA": {
+    "entrega": "os 3 prompts testados pra o Claude achar vagas, adaptar teu currículo e montar a planilha de candidaturas",
+    "link": "https://moiseskalebbe.com/testei/vaga"
   }
 }
