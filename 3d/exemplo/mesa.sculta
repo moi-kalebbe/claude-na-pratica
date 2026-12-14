@@ -1,0 +1,5 @@
+# Mesa simples: tampo com a borda arredondada e quatro pernas.
+# Gerar a peça:  sculta-3d eval --strict --out mesa.glb --render mesa.png < mesa.sculta
+_tampo = box(1.2, 0.8, 0.05, z0=0.75) | bevel(all, 0.01)
+_pernas = [cyl(0.04, 0.75, z0=0, at=(x, y, 0)) for (x, y) in [(0.5, 0.3), (-0.5, 0.3), (0.5, -0.3), (-0.5, -0.3)]]
+mesa = _tampo | add(union(_pernas)) | mat("madeira", color=(0.55, 0.35, 0.2), roughness=0.7)
