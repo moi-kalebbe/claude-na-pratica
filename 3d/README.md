@@ -29,7 +29,7 @@ Três regras que eu sigo:
 - **Um plano por frase.** Cada frase da narração ganha um enquadramento (perto, de cima, de longe) e a câmera nunca fica parada: sempre anda um pouco.
 - **Prévia antes do render.** Peço 1 quadro pequeno de cada plano, olho, peço ajuste ("a câmera entrou na parede", "o boneco saiu do quadro") e só depois mando o vídeo inteiro.
 
-**Exemplo pra testar:** na pasta [exemplo](exemplo) tem o [cena.py](exemplo/cena.py), uma cena pequena com uma mesa, um boneco e a câmera chegando perto. Baixa a pasta, abre ela no Claude Code e pede: `roda o cena.py no Blender com --previa e me mostra a imagem`. O resultado é este:
+**Exemplo pra testar:** na pasta [exemplo](exemplo) tem o [cena.py](exemplo/cena.py) e a mesa já pronta (`mesa.glb`), uma cena pequena com uma mesa, um boneco e a câmera chegando perto. Baixa a pasta, abre ela no Claude Code e pede: `roda o cena.py no Blender com --previa e me mostra a imagem`. O resultado é este:
 
 ![Prévia do exemplo](exemplo/previa.png)
 
