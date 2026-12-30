@@ -184,5 +184,10 @@
   "NATAL": {
     "entrega": "os prompts e o passo a passo pra tu sair da tua foto de perfil e decorar tudo pro Natal (Google Flow + Claude Code)",
     "link": "https://moiseskalebbe.com/testei/natal"
+  },
+  "ROLHA": {
+    "entrega": "o passo a passo pra fazer um vídeo 3D em código com o Claude, com os pedidos prontos pra copiar",
+    "link": "https://moiseskalebbe.com/testei/rolha",
+    "youtube": "u8mtwgj3pVQ"
   }
 }
